@@ -1,2 +1,3 @@
-* [How to](how-to)
-* [API](API)
+[How to](how-to)
+
+[API](API)
